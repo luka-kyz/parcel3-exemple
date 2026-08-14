@@ -1,0 +1,23 @@
+{
+  "name": "parcel3-exemple",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "parcel src/index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luka-kyz/parcel3-exemple.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/luka-kyz/parcel3-exemple/issues"
+  },
+  "homepage": "https://github.com/luka-kyz/parcel3-exemple#readme",
+  "description": "",
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
